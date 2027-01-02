@@ -1,30 +1,27 @@
-# Vignesh · Alien501
+<a href="https://www.alien501.in/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Alien501. Half hooman, half alien. Mostly asleep." width="100%">
+  </picture>
+</a>
 
-Full-stack developer — React/Next.js, Node/Flask/Django, and Flutter on the side.
+Hi, I'm **Vignesh**, a software engineer at Assetplus, Chennai.<br>
+Mutual funds by day. Music, lyrics and Tamil by night. Sleep, eventually.
 
-## Stack
+**things i made**
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
+- [**memizer**](https://memizer.alien501.in/): a vault for your memes, so your gallery can recover
+- [**lrc generator**](https://github.com/Alien501/lrc-generator): sync lyrics to a song, line by line
+- [**lrc get**](https://github.com/Alien501/LRC-Get): find synced lyrics somebody else suffered for
+- [**tamil hangman**](https://github.com/Alien501/hangman): hangman, but with 247 letters to get wrong
+- [**thirukkural**](https://github.com/Alien501/thirukural): 1330 couplets, one API, 2000 years of uptime
 
-## Contact
+**things i use**
 
-[Email](mailto:cvignesh404@gmail.com) · [Portfolio](http://alien501.in/) · [LinkedIn](https://www.linkedin.com/in/vignesh501/) · [LeetCode](https://leetcode.com/u/cvignesh404/)
+`typescript` `react` `next.js` `node` `python` `django` `flutter`
 
-## Stats
+**find me**
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alien501&show_icons=true&theme=default" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alien501&layout=compact&theme=default" height="165" alt="Top languages" />
-</div>
+[portfolio](https://www.alien501.in/) · [linkedin](https://www.linkedin.com/in/vignesh501/) · [email](mailto:cvignesh404@gmail.com)
 
----
-
-<img src="https://komarev.com/ghpvc/?username=Alien501&color=grey&style=flat" alt="Profile views" />
+<sub>psst. on my portfolio, click the big name. 3, 5 or 8 times. quickly.</sub>
